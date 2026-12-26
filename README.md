@@ -16,7 +16,6 @@
 class Danilo:
     role       = "Data Science undergraduate @ Fatec Rubens Lara"
     graduation = 2029
-    research   = "SISA research group — Fatec Rubens Lara"
     background = ["Network technician", "Cloud engineering (AWS)"]
     focus      = ["Data analysis", "Machine learning", "Backend APIs"]
     seeking    = "Internship in Data Science, Data Analytics or Backend"
